@@ -1,3 +1,6 @@
+> [!NOTE]
+> **This project is archived and no longer maintained.** It was built before Google released its official CLI for Apps Script. For local Apps Script development today, use [clasp](https://github.com/google/clasp) instead. Thanks to everyone who used and contributed to gas over the years.
+
 <img src="./images/logo/gas-logo.png" alt="gas logo" name="gas" align="right" height="96" width="96"/>
 
 # gas, the Google Apps Script command-line tool
